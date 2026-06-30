@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Dados de runtime (gerados pelo servidor)
+mood-data.json
+
+# Variáveis de ambiente
+.env
+.env.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
